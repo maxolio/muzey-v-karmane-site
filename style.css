@@ -326,7 +326,7 @@ body {
   font-family: var(--font-serif);
   font-size: clamp(1.45rem, 3vw, 2rem);
   font-weight: 400;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
   text-align: center;
 }
 
