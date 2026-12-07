@@ -347,10 +347,10 @@ body {
 
 .benefit-card {
   display: grid;
-  grid-template-columns: 28px 1fr;
-  column-gap: 12px;
+  grid-template-columns: 20px 1fr;
+  column-gap: 8px;
   row-gap: 3px;
-  padding: 14px 18px;
+  padding: 13px 15px;
   border-bottom: 1px solid var(--border);
 }
 
