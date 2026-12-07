@@ -1,0 +1,10 @@
+{
+  "name": "muzey-v-karmane-site",
+  "version": "1.0.0",
+  "description": "Лендинг-визитка проекта «Музей в кармане» (muzey-v-karmane.ru)",
+  "scripts": {
+    "dev": "live-server .",
+    "start": "live-server ."
+  },
+  "license": "MIT"
+}
