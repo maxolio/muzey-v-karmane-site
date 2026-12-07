@@ -156,10 +156,10 @@
     let isCompact = false;
     window.addEventListener('scroll', () => {
       const y = window.scrollY;
-      if (!isCompact && y > 140) {
+      if (!isCompact && y > 40) {
         isCompact = true;
         header.classList.add('is-compact');
-      } else if (isCompact && y < 80) {
+      } else if (isCompact && y < 15) {
         isCompact = false;
         header.classList.remove('is-compact');
       }
