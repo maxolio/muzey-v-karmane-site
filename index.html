@@ -150,5 +150,20 @@
       <p class="footer__legal">Самозанятый Кондратенко Максим Владимирович · ИНН 790105019608</p>
     </div>
   </footer>
+
+  <script>
+    const header = document.querySelector('.header');
+    let isCompact = false;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (!isCompact && y > 140) {
+        isCompact = true;
+        header.classList.add('is-compact');
+      } else if (isCompact && y < 80) {
+        isCompact = false;
+        header.classList.remove('is-compact');
+      }
+    }, { passive: true });
+  </script>
 </body>
 </html>

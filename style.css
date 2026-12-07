@@ -129,6 +129,11 @@ body {
   justify-content: space-between;
   gap: 16px;
   padding-block: 14px;
+  transition: padding-block 0.25s ease;
+}
+
+.header.is-compact .header__inner {
+  padding-block: 7px;
 }
 
 .brand {
