@@ -61,7 +61,7 @@
                 Разовый платёж навсегда, без подписок — PIN-код придёт на E-mail сразу после оплаты.
               </p>
             </div>
-            <a class="btn btn--buy" href="https://app.muzey-v-karmane.ru/?buy=1">Купить · 299 ₽</a>
+            <button class="btn btn--buy" type="button" data-js="open-buy-modal">Купить · 299 ₽</button>
           </div>
         </div>
       </div>
@@ -151,6 +151,40 @@
     </div>
   </footer>
 
+  <dialog class="buy-modal" data-js="buy-modal" aria-label="Открыть все музеи">
+    <div class="buy-modal__card">
+      <header class="buy-modal__header">
+        <h2 class="buy-modal__title">Открыть <span class="text-accent">все музеи</span></h2>
+        <button class="buy-modal__close" type="button" data-js="buy-modal-close" aria-label="Закрыть">✕</button>
+      </header>
+
+      <div class="buy-modal__body">
+        <p class="buy-modal__lead">Разовый платёж навсегда, без подписок:</p>
+        <ul class="buy-modal__list">
+          <li>Доступ ко всем музеям (включая новые)</li>
+          <li>Синхронизация избранных картин на всех устройствах</li>
+        </ul>
+
+        <form class="buy-modal__form" data-js="buy-form">
+          <input class="buy-modal__input"
+                 type="email"
+                 data-js="buy-email"
+                 placeholder="Ваш E-mail для получения PIN-кода"
+                 autocomplete="email"
+                 required>
+          <button class="btn btn--buy buy-modal__submit" type="submit" data-js="buy-submit">Перейти к оплате · 299 ₽</button>
+        </form>
+
+        <p class="buy-modal__status" data-js="buy-status" role="status" aria-live="polite" hidden></p>
+
+        <p class="buy-modal__note">
+          Нажимая кнопку, вы соглашаетесь с <a class="doc__link" href="./offer.html">публичной офертой</a>.
+          Уже есть код? <a class="doc__link" href="https://app.muzey-v-karmane.ru/">Войти в приложении</a>.
+        </p>
+      </div>
+    </div>
+  </dialog>
+
   <script>
     const header = document.querySelector('.header');
     let isCompact = false;
@@ -164,6 +198,61 @@
         header.classList.remove('is-compact');
       }
     }, { passive: true });
+
+    const buyModal = document.querySelector('[data-js="buy-modal"]');
+    const openBuyBtn = document.querySelector('[data-js="open-buy-modal"]');
+    const closeBuyBtn = document.querySelector('[data-js="buy-modal-close"]');
+    const buyForm = document.querySelector('[data-js="buy-form"]');
+    const buyEmail = document.querySelector('[data-js="buy-email"]');
+    const buySubmit = document.querySelector('[data-js="buy-submit"]');
+    const buyStatus = document.querySelector('[data-js="buy-status"]');
+
+    const setBuyStatus = (text = '', type = 'info') => {
+      buyStatus.textContent = text;
+      buyStatus.hidden = !text;
+      buyStatus.dataset.type = type;
+    };
+
+    openBuyBtn?.addEventListener('click', () => {
+      setBuyStatus('');
+      buyModal?.showModal();
+      buyEmail?.focus();
+    });
+
+    closeBuyBtn?.addEventListener('click', () => buyModal?.close());
+    buyModal?.addEventListener('click', (e) => {
+      if (e.target === buyModal) buyModal.close();
+    });
+
+    buyForm?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = (buyEmail?.value || '').trim().toLowerCase();
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        setBuyStatus('Введите корректный E-mail для получения PIN-кода.', 'error');
+        return;
+      }
+
+      setBuyStatus('');
+      buySubmit.disabled = true;
+      buySubmit.textContent = 'Переходим к оплате…';
+
+      try {
+        const res = await fetch('https://app.muzey-v-karmane.ru/api/get-payment-url', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok || !data.url) {
+          throw new Error(data.error || 'Не удалось создать ссылку на оплату.');
+        }
+        window.location.href = data.url;
+      } catch (err) {
+        setBuyStatus(err.message || 'Не удалось начать оплату. Попробуйте позже.', 'error');
+        buySubmit.disabled = false;
+        buySubmit.textContent = 'Перейти к оплате · 299 ₽';
+      }
+    });
   </script>
 </body>
 </html>
