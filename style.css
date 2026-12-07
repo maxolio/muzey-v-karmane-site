@@ -657,3 +657,29 @@ body {
     text-align: center;
   }
 }
+
+@media (max-width: 380px) {
+  html {
+    font-size: 14px;
+  }
+
+  .container {
+    width: min(960px, 100% - 24px);
+  }
+
+  .benefit-card {
+    grid-template-columns: 20px 1fr;
+    column-gap: 8px;
+    padding: 12px 14px;
+  }
+
+  .museum-pill {
+    padding: 10px 12px;
+    gap: 8px;
+    font-size: 0.88rem;
+  }
+
+  .museum-pill span {
+    font-size: 0.78rem;
+  }
+}
