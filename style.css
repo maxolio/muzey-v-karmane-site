@@ -339,7 +339,7 @@ body {
   padding-top: 2px;
   font-family: var(--font-serif);
   font-size: 0.85rem;
-  color: var(--accent-warm);
+  color: var(--text);
   letter-spacing: 0.04em;
 }
 
@@ -351,7 +351,7 @@ body {
   font-family: var(--font-serif);
   font-size: 1.06rem;
   font-weight: 600;
-  color: var(--text);
+  color: var(--accent-warm);
   line-height: 1.3;
 }
 
