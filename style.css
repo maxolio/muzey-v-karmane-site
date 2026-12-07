@@ -252,6 +252,13 @@ body {
   font-size: clamp(1rem, 2vw, 1.12rem);
 }
 
+.hero__brand {
+  font-family: var(--font-serif);
+  font-size: 1.18em;
+  font-weight: 600;
+  color: var(--text);
+}
+
 .hero-group {
   max-width: 680px;
   margin-inline: auto;
