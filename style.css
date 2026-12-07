@@ -412,14 +412,16 @@ body {
   color: var(--text);
   font-size: 0.92rem;
   text-align: left;
-  text-decoration: none;
-  transition: border-color 0.15s ease, transform 0.15s ease, background-color 0.15s ease;
 }
 
-.museum-pill:hover {
-  border-color: var(--accent);
-  background: var(--surface-elevated);
-  transform: translateY(-1px);
+.museum-pill__link {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.museum-pill__link:hover {
+  color: var(--accent);
 }
 
 .museum-pill span {
