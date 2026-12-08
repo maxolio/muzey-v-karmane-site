@@ -200,19 +200,6 @@
   </dialog>
 
   <script>
-    const header = document.querySelector('.header');
-    let isCompact = false;
-    window.addEventListener('scroll', () => {
-      const y = window.scrollY;
-      if (!isCompact && y > 40) {
-        isCompact = true;
-        header.classList.add('is-compact');
-      } else if (isCompact && y < 15) {
-        isCompact = false;
-        header.classList.remove('is-compact');
-      }
-    }, { passive: true });
-
     const buyModal = document.querySelector('[data-js="buy-modal"]');
     const openBuyBtn = document.querySelector('[data-js="open-buy-modal"]');
     const closeBuyBtn = document.querySelector('[data-js="buy-modal-close"]');
