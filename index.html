@@ -214,7 +214,27 @@
       buyStatus.dataset.type = type;
     };
 
+    const track = (event, meta = '') => {
+      try {
+        const body = JSON.stringify({
+          site: 'landing',
+          event,
+          meta,
+          referrer: document.referrer || '',
+        });
+        navigator.sendBeacon?.('https://app.muzey-v-karmane.ru/api/event', body);
+      } catch {}
+    };
+
+    const utm = new URLSearchParams(location.search).get('utm_source') || '';
+    track('page_view', utm);
+
+    document.querySelector('a[href^="https://app.muzey-v-karmane.ru"]')?.addEventListener('click', () => {
+      track('open_app');
+    });
+
     openBuyBtn?.addEventListener('click', () => {
+      track('buy_open');
       setBuyStatus('');
       buyModal?.showModal();
       buyEmail?.focus();
@@ -234,6 +254,7 @@
       }
 
       setBuyStatus('');
+      track('buy_submit');
       buySubmit.disabled = true;
       buySubmit.textContent = 'Переходим к оплате…';
 
