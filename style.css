@@ -336,6 +336,22 @@ body {
   line-height: 1.45;
 }
 
+.hero-offer__list {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--text);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.hero-offer__list li::marker {
+  color: var(--accent);
+}
+
 .hero-offer .btn {
   flex-shrink: 0;
 }
@@ -819,7 +835,7 @@ body {
   .hero-offer {
     flex-direction: column;
     align-items: stretch;
-    text-align: center;
+    text-align: left;
   }
 
   .hero-offer .btn {
