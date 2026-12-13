@@ -316,9 +316,9 @@ body {
   background: var(--surface-elevated);
   border: 1px solid var(--border-strong);
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
   text-align: left;
 }
 
@@ -327,13 +327,22 @@ body {
   font-size: 1.18rem;
   font-weight: 400;
   color: var(--text);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .hero-offer__desc {
   color: var(--text-muted);
   font-size: 0.88rem;
-  line-height: 1.45;
+  line-height: 1.48;
+}
+
+.hero-offer__desc + .hero-offer__desc {
+  margin-top: 8px;
+}
+
+.hero-offer__desc strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 .hero-offer__list {
@@ -350,6 +359,14 @@ body {
 
 .hero-offer__list li::marker {
   color: var(--accent);
+}
+
+.hero-offer__note {
+  margin-top: 10px;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  opacity: 0.82;
 }
 
 .hero-offer .btn {
