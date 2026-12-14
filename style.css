@@ -845,10 +845,6 @@ body {
 }
 
 @media (max-width: 600px) {
-  .actions .btn {
-    width: 100%;
-  }
-
   .hero-offer {
     flex-direction: column;
     align-items: stretch;
