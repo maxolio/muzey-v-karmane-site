@@ -246,11 +246,24 @@
     const utm = new URLSearchParams(location.search).get('utm_source') || '';
     track('page_view', utm);
 
-    if (new URLSearchParams(location.search).get('payment') === 'return') {
+    const returnParams = new URLSearchParams(location.search);
+    if (returnParams.get('payment') === 'return') {
+      const rawToken = (returnParams.get('token') || '').trim();
+      const validToken = /^[a-f0-9]{20,128}$/i.test(rawToken) ? rawToken : '';
       const cleanUrl = new URL(location.href);
       cleanUrl.searchParams.delete('payment');
+      cleanUrl.searchParams.delete('token');
       history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
-      setBuyStatus('Оплата проверяется — код доступа придёт на вашу почту в течение 1–2 минут.', 'info');
+      if (validToken) {
+        const returnLink = buyReturnActions?.querySelector('a');
+        if (returnLink) {
+          returnLink.href = `https://app.muzey-v-karmane.ru/?payment=return&token=${encodeURIComponent(validToken)}`;
+          returnLink.textContent = 'Открыть «Личный каталог»';
+        }
+        setBuyStatus('Оплата прошла! Нажмите кнопку ниже, чтобы сразу открыть «Личный каталог».', 'info');
+      } else {
+        setBuyStatus('Оплата проверяется — код доступа придёт на вашу почту в течение 1–2 минут.', 'info');
+      }
       if (buyReturnActions) buyReturnActions.hidden = false;
       buyModal?.showModal();
     }
