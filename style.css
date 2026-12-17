@@ -324,9 +324,10 @@ body {
 
 .hero-offer__title {
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 1.58rem;
   font-weight: 400;
   color: var(--text);
+  text-align: center;
   margin-bottom: 6px;
 }
 
