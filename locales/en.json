@@ -1,0 +1,153 @@
+{
+  "lang": "en",
+  "hreflang": "en",
+  "ogLocale": "en_US",
+  "path": "/en/",
+  "label": "EN",
+  "switchAria": "Language switcher",
+  "meta": {
+    "title": "Pocket Museum — Explore World Masterpieces in High Resolution",
+    "description": "Open collections of world museums with no ads or sign-up: zoom down to brushstrokes, AI art guide, 9:16 wallpapers, and blank postcards.",
+    "ogSiteName": "Pocket Museum",
+    "ogTitle": "Digital Gallery of World Art",
+    "ogDescription": "Masterpieces from leading museums always with you — in high resolution, with an AI art guide and zero ads."
+  },
+  "hero": {
+    "titleHtml": "World Art <span class=\"text-accent\">in&nbsp;One App</span>",
+    "subtitleHtml": "<span class=\"hero__brand\">Pocket <span class=\"text-accent\">Museum</span></span> is a curated digital gallery powered by open museum archives.\n          Explore masterpieces in high resolution, read artwork stories with our AI guide, and build your personal collection.",
+    "imgAlt": "Pocket Museum — vintage engraving of a winged messenger",
+    "openLabel": "Open the gallery for free:",
+    "openCta": "Open Web App",
+    "openHref": "https://app.muzey-v-karmane.ru/?lang=en",
+    "extraLabel": "Optional upgrade:",
+    "offerTitleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
+    "offerFreeHtml": "<strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.",
+    "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):",
+    "offerList": [
+      "expand your profile limit up to 500 saved artworks;",
+      "sync your personal collection across all devices via email and a 6-digit access code."
+    ],
+    "offerNote": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
+    "buyCta": "Upgrade · 299 ₽"
+  },
+  "sections": {
+    "benefitsTitleHtml": "About <span class=\"text-accent\">the App</span>",
+    "museumsTitleHtml": "Museums <span class=\"text-accent\">in the Collection</span>",
+    "faqTitleHtml": "Frequently Asked <span class=\"text-accent\">Questions</span>"
+  },
+  "benefits": [
+    {
+      "num": "01",
+      "titleHtml": "Leading World Museums for Free",
+      "text": "Thousands of high-resolution paintings from open museum archives (Open Access, CC0) — no sign-up, no ads, and no subscription."
+    },
+    {
+      "num": "02",
+      "titleHtml": "Personal Catalog &amp; Cloud Sync\n              <span class=\"badge-pro\">★ Optional · 299 ₽</span>",
+      "text": "Local Favorites store up to 5 bookmarks on your device for free, while Personal Catalog expands the limit to 500 artworks and syncs across all your devices."
+    },
+    {
+      "num": "03",
+      "titleHtml": "Instant Translation of World Archives",
+      "text": "Explore Dutch and Japanese archives effortlessly — translate artwork titles, artist names, and museum notes into English in one tap."
+    },
+    {
+      "num": "04",
+      "titleHtml": "AI Art Guide “About the Painting”",
+      "text": "A clear, engaging story about the subject, artist, era, and hidden details — grounded in verified museum records and facts."
+    },
+    {
+      "num": "05",
+      "titleHtml": "Smart Search &amp; Viewing Modes",
+      "text": "Curated tags by artists, genres, and moods, plus shuffle discovery or sequential gallery browsing."
+    },
+    {
+      "num": "06",
+      "titleHtml": "Zoom Down to Every Brushstroke",
+      "text": "Museum-grade resolution lets you inspect canvas texture and tiny details. Download full-resolution originals or save and share a cropped detail with friends."
+    },
+    {
+      "num": "07",
+      "titleHtml": "Easy on the Eyes",
+      "text": "7 handcrafted color themes, zero visual clutter, and instant home-screen install as a web app (PWA)."
+    },
+    {
+      "num": "08",
+      "titleHtml": "Workshop",
+      "text": "9:16 phone wallpapers and clean blank postcards crafted from masterpieces in the collection — ready to save, share, or print."
+    }
+  ],
+  "museums": [
+    { "name": "Cleveland Museum of Art", "url": "https://www.clevelandart.org/", "location": "Cleveland, USA" },
+    { "name": "The Met", "url": "https://www.metmuseum.org/", "location": "New York, USA" },
+    { "name": "Rijksmuseum", "url": "https://www.rijksmuseum.nl/", "location": "Amsterdam, Netherlands" },
+    { "name": "National Gallery of Art", "url": "https://www.nga.gov/", "location": "Washington, D.C., USA" },
+    { "name": "Minneapolis Institute of Art", "url": "https://new.artsmia.org/", "location": "Minneapolis, USA" },
+    { "name": "Japan Search", "url": "https://jpsearch.go.jp/en/", "location": "Tokyo, Japan" }
+  ],
+  "faq": [
+    {
+      "q": "Can I explore artworks for free without signing up?",
+      "a": "Yes. Browsing open museum collections, high-resolution zoom, archive translation, the AI Art Guide “About the Painting”, the Workshop section, and up to 5 local bookmarks in Favorites are all free with no sign-up."
+    },
+    {
+      "q": "Where do the images come from and is it legal?",
+      "a": "All artworks load directly from official Open Access / CC0 public-domain programs of leading museums: Cleveland Museum of Art, The Met, Rijksmuseum, National Gallery of Art, Minneapolis Institute of Art, and Japan Search."
+    },
+    {
+      "q": "How does the AI Art Guide work?",
+      "a": "Tap “About the Painting” on any artwork to get a concise story about its plot, artist, historical context, and visual details based on verified museum data. You can also translate Japanese and Dutch archive metadata into English in one tap."
+    },
+    {
+      "q": "Can I download high-resolution paintings or phone wallpapers?",
+      "a": "Yes. In zoom mode you can inspect every brushstroke, download the full-resolution original, or save and share a cropped detail. In the Workshop section you’ll also find 9:16 phone wallpapers and blank postcards."
+    },
+    {
+      "q": "How does the optional Personal Catalog (299 ₽) work?",
+      "a": "It is an optional one-time upgrade (paid in RUB via Russian cards / SBP, with no subscriptions). After payment you receive a 6-digit access code by email that expands Favorites to 500 artworks and syncs them across your devices."
+    },
+    {
+      "q": "Do I need to install an app?",
+      "a": "Not necessarily — the gallery works right in your phone or desktop browser at app.muzey-v-karmane.ru. You can also add it to your home screen as a web app (PWA) for quick access."
+    }
+  ],
+  "footer": {
+    "links": [
+      { "label": "Privacy Policy", "href": "https://app.muzey-v-karmane.ru/privacy-en.html" },
+      { "label": "Public Offer (RU)", "href": "/offer.html" },
+      { "label": "newmax9549@gmail.com", "href": "mailto:newmax9549@gmail.com" }
+    ],
+    "copyHtml": "© <span class=\"text-accent\">20</span>26 <span class=\"text-accent\">Pocket</span> Museum",
+    "legalHtml": ""
+  },
+  "modal": {
+    "ariaLabel": "Personal Catalog",
+    "titleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
+    "closeAria": "Close",
+    "leadHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian cards / SBP, no subscriptions):",
+    "list": [
+      "expand your profile limit up to 500 saved artworks;",
+      "sync across all devices via email and a 6-digit access code."
+    ],
+    "note": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
+    "emailPlaceholder": "Email address for your access code",
+    "consentOfferHtml": "I accept the <a class=\"doc__link\" href=\"/offer.html\" target=\"_blank\" rel=\"noopener noreferrer\">Public Offer (RU)</a>",
+    "consentPdHtml": "I agree to the <a class=\"doc__link\" href=\"/consent.html\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Consent (RU)</a> and <a class=\"doc__link\" href=\"https://app.muzey-v-karmane.ru/privacy-en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>",
+    "submitLabel": "Pay · 299 ₽",
+    "enterCodeHref": "https://app.muzey-v-karmane.ru/?enter_code=1&lang=en",
+    "enterCodeLabel": "Enter code",
+    "haveCodeHtml": "Already have an access code? <a class=\"doc__link\" href=\"https://app.muzey-v-karmane.ru/?enter_code=1&lang=en\" target=\"_blank\" rel=\"noopener noreferrer\">Sign in to the web app</a>."
+  },
+  "js": {
+    "returnUrlBase": "https://app.muzey-v-karmane.ru/?payment=return&lang=en&token=",
+    "returnCta": "Open Personal Catalog",
+    "returnPaidStatus": "Payment complete! Click the button below to open your Personal Catalog right away.",
+    "returnPendingStatus": "Verifying payment — your access code will arrive by email within 1–2 minutes.",
+    "invalidEmail": "Please enter a valid email address to receive your access code.",
+    "missingConsents": "Please check both consent boxes before continuing.",
+    "redirecting": "Redirecting to checkout…",
+    "createUrlError": "Could not create a payment link.",
+    "startPaymentError": "Could not start payment. Please try again later.",
+    "submitLabel": "Pay · 299 ₽"
+  }
+}

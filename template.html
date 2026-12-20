@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{META_TITLE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL_URL}}">
+{{HREFLANG_LINKS}}
+  <meta name="yandex-verification" content="75559b0c0c709300">
+  <meta name="google-site-verification" content="LyHymv_4Q_jhvSFonRat74TPZB9RuTDzyXFUe7CscAk">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{OG_SITE_NAME}}">
+  <meta property="og:locale" content="{{OG_LOCALE}}">
+  <meta property="og:title" content="{{OG_TITLE}}">
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:url" content="{{CANONICAL_URL}}">
+  <meta property="og:image" content="https://muzey-v-karmane.ru/images/hero-angel.jpg?v=4">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="900">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{OG_TITLE}}">
+  <meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+  <meta name="twitter:image" content="https://muzey-v-karmane.ru/images/hero-angel.jpg?v=4">
+  <link rel="icon" href="/favicon.ico?v=4" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-round.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
+  <link rel="stylesheet" href="/style.css?v=2">
+  <script type="application/ld+json">
+{{FAQ_JSON_LD}}
+  </script>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <nav class="lang-switch" aria-label="{{SWITCH_ARIA}}">
+{{LANG_SWITCH}}
+        </nav>
+
+        <h1 class="hero__title">{{HERO_TITLE_HTML}}</h1>
+        <p class="hero__subtitle">
+          {{HERO_SUBTITLE_HTML}}
+        </p>
+
+        <figure class="hero__art">
+          <img
+            class="hero__img"
+            src="/images/hero-angel.jpg?v=4"
+            alt="{{HERO_IMG_ALT}}"
+            width="900"
+            height="900"
+          >
+        </figure>
+
+        <div class="hero-divider" aria-hidden="true"></div>
+
+        <div class="hero-group">
+          <p class="hero-label">{{HERO_OPEN_LABEL}}</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="{{HERO_OPEN_HREF}}" target="_blank" rel="noopener noreferrer">{{HERO_OPEN_CTA}}</a>
+          </div>
+        </div>
+
+        <div class="hero-divider" aria-hidden="true"></div>
+
+        <div class="hero-group">
+          <p class="hero-label">{{HERO_EXTRA_LABEL}}</p>
+          <div class="hero-offer">
+            <div class="hero-offer__text">
+              <h2 class="hero-offer__title">{{HERO_OFFER_TITLE_HTML}}</h2>
+              <p class="hero-offer__desc">
+                {{HERO_OFFER_FREE_HTML}}
+              </p>
+              <p class="hero-offer__desc">
+                {{HERO_OFFER_PAID_HTML}}
+              </p>
+              <ul class="hero-offer__list">
+{{HERO_OFFER_LIST_HTML}}
+              </ul>
+              <p class="hero-offer__note">
+                {{HERO_OFFER_NOTE}}
+              </p>
+            </div>
+            <button class="btn btn--buy" type="button" data-js="open-buy-modal">{{HERO_BUY_CTA}}</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="benefits">
+      <div class="container">
+        <h2 class="section__title">{{BENEFITS_TITLE_HTML}}</h2>
+        <div class="benefits">
+{{BENEFITS_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="museums">
+      <div class="container">
+        <h2 class="section__title">{{MUSEUMS_TITLE_HTML}}</h2>
+        <div class="museums">
+{{MUSEUMS_HTML}}
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <h2 class="section__title">{{FAQ_TITLE_HTML}}</h2>
+        <div class="faq">
+{{FAQ_HTML}}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__links">
+{{FOOTER_LINKS_HTML}}
+      </div>
+
+      <p class="footer__copy">{{FOOTER_COPY_HTML}}</p>
+{{FOOTER_LEGAL_HTML}}
+    </div>
+  </footer>
+
+  <dialog class="buy-modal" data-js="buy-modal" aria-label="{{MODAL_ARIA_LABEL}}">
+    <div class="buy-modal__card">
+      <header class="buy-modal__header">
+        <h2 class="buy-modal__title">{{MODAL_TITLE_HTML}}</h2>
+        <button class="buy-modal__close" type="button" data-js="buy-modal-close" aria-label="{{MODAL_CLOSE_ARIA}}">✕</button>
+      </header>
+
+      <div class="buy-modal__body">
+        <p class="buy-modal__lead">{{MODAL_LEAD_HTML}}</p>
+        <ul class="buy-modal__list">
+{{MODAL_LIST_HTML}}
+        </ul>
+        <p class="hero-offer__note">{{MODAL_NOTE}}</p>
+
+        <form class="buy-modal__form" data-js="buy-form">
+          <input class="buy-modal__input"
+                 type="email"
+                 data-js="buy-email"
+                 placeholder="{{MODAL_EMAIL_PLACEHOLDER}}"
+                 autocomplete="email"
+                 required>
+          <div class="buy-modal__consents">
+            <label class="buy-modal__consent">
+              <input type="checkbox" data-js="buy-consent-offer" required>
+              <span>{{MODAL_CONSENT_OFFER_HTML}}</span>
+            </label>
+            <label class="buy-modal__consent">
+              <input type="checkbox" data-js="buy-consent-pd" required>
+              <span>{{MODAL_CONSENT_PD_HTML}}</span>
+            </label>
+          </div>
+          <button class="btn btn--buy buy-modal__submit" type="submit" data-js="buy-submit">{{MODAL_SUBMIT_LABEL}}</button>
+        </form>
+
+        <p class="buy-modal__status" data-js="buy-status" role="status" aria-live="polite" hidden></p>
+
+        <div class="buy-modal__return-actions" data-js="buy-return-actions" hidden>
+          <a class="btn btn--buy buy-modal__submit" href="{{MODAL_ENTER_CODE_HREF}}">{{MODAL_ENTER_CODE_LABEL}}</a>
+        </div>
+
+        <p class="buy-modal__note">
+          {{MODAL_HAVE_CODE_HTML}}
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const PAGE_LANG = {{PAGE_LANG_JSON}};
+    const I18N = {{JS_STRINGS_JSON}};
+
+    const buyModal = document.querySelector('[data-js="buy-modal"]');
+    const openBuyBtn = document.querySelector('[data-js="open-buy-modal"]');
+    const closeBuyBtn = document.querySelector('[data-js="buy-modal-close"]');
+    const buyForm = document.querySelector('[data-js="buy-form"]');
+    const buyEmail = document.querySelector('[data-js="buy-email"]');
+    const buyConsentOffer = document.querySelector('[data-js="buy-consent-offer"]');
+    const buyConsentPd = document.querySelector('[data-js="buy-consent-pd"]');
+    const buySubmit = document.querySelector('[data-js="buy-submit"]');
+    const buyStatus = document.querySelector('[data-js="buy-status"]');
+    const buyReturnActions = document.querySelector('[data-js="buy-return-actions"]');
+
+    const setBuyStatus = (text = '', type = 'info') => {
+      buyStatus.textContent = text;
+      buyStatus.hidden = !text;
+      buyStatus.dataset.type = type;
+    };
+
+    const track = (event, meta = '') => {
+      try {
+        const body = JSON.stringify({
+          site: 'landing',
+          event,
+          meta: meta ? `${PAGE_LANG}:${meta}` : PAGE_LANG,
+          referrer: document.referrer || '',
+        });
+        navigator.sendBeacon?.('https://app.muzey-v-karmane.ru/api/event', body);
+      } catch {}
+    };
+
+    const utm = new URLSearchParams(location.search).get('utm_source') || '';
+    track('page_view', utm);
+
+    const returnParams = new URLSearchParams(location.search);
+    if (returnParams.get('payment') === 'return') {
+      const rawToken = (returnParams.get('token') || '').trim();
+      const validToken = /^[a-f0-9]{20,128}$/i.test(rawToken) ? rawToken : '';
+      const cleanUrl = new URL(location.href);
+      cleanUrl.searchParams.delete('payment');
+      cleanUrl.searchParams.delete('token');
+      history.replaceState(null, '', cleanUrl.pathname + cleanUrl.search + cleanUrl.hash);
+      if (validToken) {
+        const returnLink = buyReturnActions?.querySelector('a');
+        if (returnLink) {
+          returnLink.href = `${I18N.returnUrlBase}${encodeURIComponent(validToken)}`;
+          returnLink.textContent = I18N.returnCta;
+        }
+        setBuyStatus(I18N.returnPaidStatus, 'info');
+      } else {
+        setBuyStatus(I18N.returnPendingStatus, 'info');
+      }
+      if (buyReturnActions) buyReturnActions.hidden = false;
+      buyModal?.showModal();
+    }
+
+    document.querySelector('a[href^="https://app.muzey-v-karmane.ru"]')?.addEventListener('click', () => {
+      track('open_app');
+    });
+
+    openBuyBtn?.addEventListener('click', () => {
+      track('buy_open');
+      setBuyStatus('');
+      if (buyReturnActions) buyReturnActions.hidden = true;
+      buyModal?.showModal();
+      buyEmail?.focus();
+    });
+
+    closeBuyBtn?.addEventListener('click', () => buyModal?.close());
+    buyModal?.addEventListener('click', (e) => {
+      if (e.target === buyModal) buyModal.close();
+    });
+
+    buyForm?.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = (buyEmail?.value || '').trim().toLowerCase();
+      const offerAccepted = Boolean(buyConsentOffer?.checked);
+      const pdConsentAccepted = Boolean(buyConsentPd?.checked);
+
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        setBuyStatus(I18N.invalidEmail, 'error');
+        return;
+      }
+      if (!offerAccepted || !pdConsentAccepted) {
+        setBuyStatus(I18N.missingConsents, 'error');
+        return;
+      }
+
+      setBuyStatus('');
+      track('buy_submit');
+      buySubmit.disabled = true;
+      buySubmit.textContent = I18N.redirecting;
+
+      try {
+        const res = await fetch('https://app.muzey-v-karmane.ru/api/get-payment-url', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, offerAccepted, pdConsentAccepted, source: 'landing', lang: PAGE_LANG }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.ok || !data.url) {
+          throw new Error(data.error || I18N.createUrlError);
+        }
+        window.location.href = data.url;
+      } catch (err) {
+        setBuyStatus(err.message || I18N.startPaymentError, 'error');
+        buySubmit.disabled = false;
+        buySubmit.textContent = I18N.submitLabel;
+      }
+    });
+  </script>
+</body>
+</html>

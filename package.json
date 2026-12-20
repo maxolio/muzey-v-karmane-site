@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Лендинг-визитка проекта «Музей в кармане» (muzey-v-karmane.ru)",
   "scripts": {
+    "build": "node build.mjs",
     "dev": "live-server .",
     "start": "live-server ."
   },
