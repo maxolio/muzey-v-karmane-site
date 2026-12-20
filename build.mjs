@@ -97,7 +97,12 @@ function renderPage(template, locale, allLocales) {
             <p class="faq__answer">${escapeHtml(item.a)}</p>
           </details>`).join('\n\n');
   const footerLinksHtml = locale.footer.links
-    .map((l) => `        <a class="footer__link" href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a>`)
+    .map((l) => {
+      const targetAttrs = String(l.href || '').startsWith('mailto:')
+        ? ''
+        : ' target="_blank" rel="noopener noreferrer"';
+      return `        <a class="footer__link" href="${escapeHtml(l.href)}"${targetAttrs}>${escapeHtml(l.label)}</a>`;
+    })
     .join('\n');
   const footerLegalHtml = locale.footer.legalHtml ? `      ${locale.footer.legalHtml}` : '';
 

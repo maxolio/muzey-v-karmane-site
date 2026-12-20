@@ -27,7 +27,7 @@
   <link rel="icon" href="/favicon.ico?v=4" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-round.png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="/style.css?v=2">
+  <link rel="stylesheet" href="/style.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,31 +118,6 @@
             <a class="btn btn--primary" href="https://app.muzey-v-karmane.ru/?lang=en" target="_blank" rel="noopener noreferrer">Open Web App</a>
           </div>
         </div>
-
-        <div class="hero-divider" aria-hidden="true"></div>
-
-        <div class="hero-group">
-          <p class="hero-label">Optional upgrade:</p>
-          <div class="hero-offer">
-            <div class="hero-offer__text">
-              <h2 class="hero-offer__title">Personal <span class="text-accent">Catalog</span></h2>
-              <p class="hero-offer__desc">
-                <strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.
-              </p>
-              <p class="hero-offer__desc">
-                <strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):
-              </p>
-              <ul class="hero-offer__list">
-                <li>expand your profile limit up to 500 saved artworks;</li>
-                <li>sync your personal collection across all devices via email and a 6-digit access code.</li>
-              </ul>
-              <p class="hero-offer__note">
-                Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.
-              </p>
-            </div>
-            <button class="btn btn--buy" type="button" data-js="open-buy-modal">Upgrade · 299 ₽</button>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -218,6 +193,33 @@
       </div>
     </section>
 
+    <section class="section" id="personal-catalog">
+      <div class="container">
+        <div class="hero-group">
+          <p class="hero-label">Optional upgrade:</p>
+          <div class="hero-offer">
+            <div class="hero-offer__text">
+              <h2 class="hero-offer__title">Personal <span class="text-accent">Catalog</span></h2>
+              <p class="hero-offer__desc">
+                <strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.
+              </p>
+              <p class="hero-offer__desc">
+                <strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):
+              </p>
+              <ul class="hero-offer__list">
+                <li>expand your profile limit up to 500 saved artworks;</li>
+                <li>sync your personal collection across all devices via email and a 6-digit access code.</li>
+              </ul>
+              <p class="hero-offer__note">
+                Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.
+              </p>
+            </div>
+            <button class="btn btn--buy" type="button" data-js="open-buy-modal">Upgrade · 299 ₽</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="museums">
       <div class="container">
         <h2 class="section__title">Museums <span class="text-accent">in the Collection</span></h2>
@@ -273,8 +275,8 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__links">
-        <a class="footer__link" href="https://app.muzey-v-karmane.ru/privacy-en.html">Privacy Policy</a>
-        <a class="footer__link" href="/offer.html">Public Offer (RU)</a>
+        <a class="footer__link" href="/en/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a class="footer__link" href="/en/offer.html" target="_blank" rel="noopener noreferrer">Public Offer</a>
         <a class="footer__link" href="mailto:newmax9549@gmail.com">newmax9549@gmail.com</a>
       </div>
 
@@ -308,11 +310,11 @@
           <div class="buy-modal__consents">
             <label class="buy-modal__consent">
               <input type="checkbox" data-js="buy-consent-offer" required>
-              <span>I accept the <a class="doc__link" href="/offer.html" target="_blank" rel="noopener noreferrer">Public Offer (RU)</a></span>
+              <span>I accept the <a class="doc__link" href="/en/offer.html" target="_blank" rel="noopener noreferrer">Public Offer</a></span>
             </label>
             <label class="buy-modal__consent">
               <input type="checkbox" data-js="buy-consent-pd" required>
-              <span>I agree to the <a class="doc__link" href="/consent.html" target="_blank" rel="noopener noreferrer">Personal Data Consent (RU)</a> and <a class="doc__link" href="https://app.muzey-v-karmane.ru/privacy-en.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a></span>
+              <span>I agree to the <a class="doc__link" href="/en/consent.html" target="_blank" rel="noopener noreferrer">Personal Data Consent</a> and <a class="doc__link" href="/en/privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a></span>
             </label>
           </div>
           <button class="btn btn--buy buy-modal__submit" type="submit" data-js="buy-submit">Pay · 299 ₽</button>

@@ -113,8 +113,8 @@
   ],
   "footer": {
     "links": [
-      { "label": "Privacy Policy", "href": "https://app.muzey-v-karmane.ru/privacy-en.html" },
-      { "label": "Public Offer (RU)", "href": "/offer.html" },
+      { "label": "Privacy Policy", "href": "/en/privacy.html" },
+      { "label": "Public Offer", "href": "/en/offer.html" },
       { "label": "newmax9549@gmail.com", "href": "mailto:newmax9549@gmail.com" }
     ],
     "copyHtml": "© <span class=\"text-accent\">20</span>26 <span class=\"text-accent\">Pocket</span> Museum",
@@ -131,8 +131,8 @@
     ],
     "note": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
     "emailPlaceholder": "Email address for your access code",
-    "consentOfferHtml": "I accept the <a class=\"doc__link\" href=\"/offer.html\" target=\"_blank\" rel=\"noopener noreferrer\">Public Offer (RU)</a>",
-    "consentPdHtml": "I agree to the <a class=\"doc__link\" href=\"/consent.html\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Consent (RU)</a> and <a class=\"doc__link\" href=\"https://app.muzey-v-karmane.ru/privacy-en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>",
+    "consentOfferHtml": "I accept the <a class=\"doc__link\" href=\"/en/offer.html\" target=\"_blank\" rel=\"noopener noreferrer\">Public Offer</a>",
+    "consentPdHtml": "I agree to the <a class=\"doc__link\" href=\"/en/consent.html\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Consent</a> and <a class=\"doc__link\" href=\"/en/privacy.html\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>",
     "submitLabel": "Pay · 299 ₽",
     "enterCodeHref": "https://app.muzey-v-karmane.ru/?enter_code=1&lang=en",
     "enterCodeLabel": "Enter code",
