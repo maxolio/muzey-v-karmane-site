@@ -14,7 +14,7 @@
   },
   "hero": {
     "titleHtml": "World Art <span class=\"text-accent\">in&nbsp;One App</span>",
-    "subtitleHtml": "<span class=\"hero__brand\">Pocket <span class=\"text-accent\">Museum</span></span> is a personal world-art gallery that is always a pleasure to visit.\n          Discover remarkable artworks, explore the stories behind the paintings and their artists, inspect every brushstroke up close, save your favorites for later, and share your finds with friends.",
+    "subtitleHtml": "<span class=\"hero__brand\">Pocket <span class=\"text-accent\">Museum</span></span> is a personal world-art gallery that is always a pleasure to visit.\n          Discover remarkable artworks, explore the stories behind the paintings and their artists, inspect every brushstroke up close, save your favorites for later, and share your finds.",
     "imgAlt": "Pocket Museum — vintage engraving of a winged messenger",
     "openLabel": "Open the gallery for free:",
     "openCta": "Open Web App",
@@ -39,7 +39,7 @@
     {
       "num": "01",
       "titleHtml": "Leading World Museums for Free",
-      "text": "Thousands of high-resolution paintings from open museum archives (Open Access, CC0) — no sign-up and no subscription."
+      "text": "Over 40,000 masterpieces — paintings, drawings, and prints from open museum archives across Europe, the US, and Japan (Open Access, CC0) with no sign-up or subscription."
     },
     {
       "num": "02",
@@ -49,27 +49,27 @@
     {
       "num": "03",
       "titleHtml": "Instant Translation of World Archives",
-      "text": "Explore Dutch and Japanese archives effortlessly — translate artwork titles, artist names, and museum notes into English in one tap."
+      "text": "Explore world museum archives effortlessly — built-in translation for titles, artist names, museum notes, and search."
     },
     {
       "num": "04",
-      "titleHtml": "AI Art Guide “About the Painting”",
+      "titleHtml": "AI Guide “About artwork”",
       "text": "A clear, engaging story about the subject, artist, era, and hidden details — grounded in verified museum records and facts."
     },
     {
       "num": "05",
       "titleHtml": "Smart Search &amp; Viewing Modes",
-      "text": "Curated tags by artists, genres, and moods, plus shuffle discovery or sequential gallery browsing."
+      "text": "Quick tags by artists and themes, curated sections in every museum, plus shuffle discovery or sequential browsing."
     },
     {
       "num": "06",
       "titleHtml": "Zoom Down to Every Brushstroke",
-      "text": "Museum-grade resolution lets you inspect canvas texture and tiny details. Download full-resolution originals or save and share a cropped detail with friends."
+      "text": "Zoom loads an HD version so you can inspect canvas texture and tiny details, download the full-resolution original, or save and share a cropped screen detail as a phone wallpaper."
     },
     {
       "num": "07",
       "titleHtml": "Easy on the Eyes",
-      "text": "7 handcrafted color themes, zero visual clutter, and instant home-screen install as a web app (PWA)."
+      "text": "7 handcrafted color themes — from light gallery mat to dark night room — and instant home-screen install as a web app (PWA)."
     },
     {
       "num": "08",
@@ -96,7 +96,7 @@
     },
     {
       "q": "How does the AI Art Guide work?",
-      "a": "Tap “About the Painting” on any artwork to get a concise story about its plot, artist, historical context, and visual details based on verified museum data. You can also translate Japanese and Dutch archive metadata into English in one tap."
+      "a": "Tap “About artwork” on any piece to get a concise story about its plot, artist, historical context, and visual details based on verified museum data. You can also translate museum metadata and search in one tap."
     },
     {
       "q": "Can I download high-resolution paintings or phone wallpapers?",
