@@ -98,6 +98,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -711,10 +712,19 @@ body {
 }
 
 /* Buy Modal */
+html:has(.buy-modal[open]),
+html:has(.buy-modal[open]) body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
 .buy-modal {
   margin: auto;
   padding: 0;
   width: min(440px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
   background: var(--surface);
