@@ -22,13 +22,14 @@
     "extraLabel": "Optional upgrade:",
     "offerTitleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
     "offerFreeHtml": "<strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.",
-    "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):",
+    "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399&nbsp;₽</strong>, no subscriptions (permanent access for the lifetime of the service):",
     "offerList": [
-      "expand your profile limit up to 500 saved artworks;",
-      "sync your personal collection across all devices via email and a 6-digit access code."
+      "Up to 500 paintings and postcards in your personal collection",
+      "Access and sync across all devices (phone, tablet, PC) via email and a 6-digit code — your collection stays safe when you switch devices",
+      "Support the project — help us add new museums, translations, and museum notes"
     ],
-    "offerNote": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
-    "buyCta": "Upgrade · 399 ₽"
+    "offerNote": "Only your text list of bookmarks is stored — images load directly from open museum archives.",
+    "buyCta": "Upgrade · 399\u00A0₽"
   },
   "sections": {
     "benefitsTitleHtml": "About <span class=\"text-accent\">the App</span>",
@@ -124,12 +125,13 @@
     "ariaLabel": "Personal Catalog",
     "titleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
     "closeAria": "Close",
-    "leadHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399 ₽</strong> (Russian cards / SBP, no subscriptions):",
+    "leadHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399&nbsp;₽</strong>, no subscriptions (permanent access for the lifetime of the service):",
     "list": [
-      "expand your profile limit up to 500 saved artworks;",
-      "sync across all devices via email and a 6-digit access code."
+      "Up to 500 paintings and postcards in your personal collection",
+      "Access and sync across all devices (phone, tablet, PC) via email and a 6-digit code — your collection stays safe when you switch devices",
+      "Support the project — help us add new museums, translations, and museum notes"
     ],
-    "note": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
+    "note": "Only your text list of bookmarks is stored — images load directly from open museum archives.",
     "emailPlaceholder": "Email address for your access code",
     "consentOfferHtml": "I accept the <a class=\"doc__link\" href=\"/en/offer.html\" target=\"_blank\" rel=\"noopener noreferrer\">Public Offer</a>",
     "consentPdHtml": "I agree to the <a class=\"doc__link\" href=\"/en/consent.html\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Consent</a> and <a class=\"doc__link\" href=\"/en/privacy.html\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>",
