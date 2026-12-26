@@ -27,7 +27,7 @@
   <link rel="icon" href="/favicon.ico?v=4" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-round.png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="/style.css?v=5">
+  <link rel="stylesheet" href="/style.css?v=6">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -90,8 +90,14 @@
     <section class="hero">
       <div class="container">
         <nav class="lang-switch" aria-label="Выбор языка">
-          <a class="lang-switch__link is-active" href="/" hreflang="ru" aria-current="page">RU</a>
-          <a class="lang-switch__link" href="/en/" hreflang="en">EN</a>
+          <button class="lang-switch__btn" type="button" data-js="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="Выбор языка">
+            <span>RU</span>
+            <svg class="lang-switch__chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-switch__menu" data-js="lang-menu" hidden>
+            <a class="lang-switch__option is-active" href="/" hreflang="ru" aria-current="page"><span>Русский</span><span class="lang-switch__code">RU</span></a>
+            <a class="lang-switch__option" href="/en/" hreflang="en"><span>English</span><span class="lang-switch__code">EN</span></a>
+          </div>
         </nav>
 
         <h1 class="hero__title">Мировая живопись <span class="text-accent">в&nbsp;одном приложении</span></h1>
@@ -200,9 +206,6 @@
           <div class="hero-offer">
             <div class="hero-offer__text">
               <h2 class="hero-offer__title">Личный <span class="text-accent">каталог</span></h2>
-              <p class="hero-offer__desc">
-                <strong>Бесплатно и без регистрации:</strong> открытые коллекции мировых музеев (архивы CC0), просмотр, перевод и сохранение до 5 закладок в локальном «Избранном» на вашем устройстве.
-              </p>
               <p class="hero-offer__desc">
                 <strong>Личный каталог</strong> — разовая оплата <strong>399&nbsp;₽</strong>, без подписок (постоянный доступ на весь период работы сервиса):
               </p>
@@ -338,6 +341,31 @@
   <script>
     const PAGE_LANG = "ru";
     const I18N = {"returnUrlBase":"https://app.muzey-v-karmane.ru/?payment=return&token=","returnCta":"Открыть «Личный каталог»","returnPaidStatus":"Оплата прошла! Нажмите кнопку ниже, чтобы сразу открыть «Личный каталог».","returnPendingStatus":"Оплата проверяется — код доступа придёт на вашу почту в течение 1–2 минут.","invalidEmail":"Введите корректный адрес электронной почты для получения кода доступа.","missingConsents":"Отметьте оба согласия: с публичной офертой и на обработку персональных данных.","redirecting":"Переходим к оплате…","createUrlError":"Не удалось создать ссылку на оплату.","startPaymentError":"Не удалось начать оплату. Попробуйте позже.","submitLabel":"Оплатить · 399 ₽"};
+
+    const langToggle = document.querySelector('[data-js="lang-toggle"]');
+    const langMenu = document.querySelector('[data-js="lang-menu"]');
+    if (langToggle && langMenu) {
+      const closeLangMenu = ({ restoreFocus = false } = {}) => {
+        if (langMenu.hidden) return;
+        langMenu.hidden = true;
+        langToggle.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) langToggle.focus();
+      };
+      langToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = langMenu.hidden;
+        langMenu.hidden = !willOpen;
+        langToggle.setAttribute('aria-expanded', String(willOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!langMenu.hidden && !langMenu.contains(e.target) && !langToggle.contains(e.target)) {
+          closeLangMenu();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLangMenu({ restoreFocus: true });
+      });
+    }
 
     const buyModal = document.querySelector('[data-js="buy-modal"]');
     const openBuyBtn = document.querySelector('[data-js="open-buy-modal"]');

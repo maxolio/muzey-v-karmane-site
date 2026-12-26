@@ -47,12 +47,22 @@ function buildHreflangLinks(locales) {
 }
 
 function buildLangSwitch(locales, currentLang) {
-  return locales.map((loc) => {
+  const current = locales.find((l) => l.lang === currentLang) || locales[0];
+  const items = locales.map((loc) => {
     const active = loc.lang === currentLang;
-    const cls = active ? 'lang-switch__link is-active' : 'lang-switch__link';
+    const cls = active ? 'lang-switch__option is-active' : 'lang-switch__option';
     const currentAttr = active ? ' aria-current="page"' : '';
-    return `          <a class="${cls}" href="${loc.path}" hreflang="${escapeHtml(loc.hreflang)}"${currentAttr}>${escapeHtml(loc.label)}</a>`;
+    const nativeName = loc.nativeName || loc.label;
+    return `            <a class="${cls}" href="${loc.path}" hreflang="${escapeHtml(loc.hreflang)}"${currentAttr}><span>${escapeHtml(nativeName)}</span><span class="lang-switch__code">${escapeHtml(loc.label)}</span></a>`;
   }).join('\n');
+
+  return `          <button class="lang-switch__btn" type="button" data-js="lang-toggle" aria-haspopup="true" aria-expanded="false" aria-label="${escapeHtml(current.switchAria)}">
+            <span>${escapeHtml(current.label)}</span>
+            <svg class="lang-switch__chevron" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5L5 6.5L8 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-switch__menu" data-js="lang-menu" hidden>
+${items}
+          </div>`;
 }
 
 function buildFaqJsonLd(faq) {
@@ -127,7 +137,6 @@ function renderPage(template, locale, allLocales) {
     '{{HERO_OPEN_CTA}}': escapeHtml(locale.hero.openCta),
     '{{HERO_EXTRA_LABEL}}': escapeHtml(locale.hero.extraLabel),
     '{{HERO_OFFER_TITLE_HTML}}': locale.hero.offerTitleHtml,
-    '{{HERO_OFFER_FREE_HTML}}': locale.hero.offerFreeHtml,
     '{{HERO_OFFER_PAID_HTML}}': locale.hero.offerPaidHtml,
     '{{HERO_OFFER_LIST_HTML}}': offerListHtml,
     '{{HERO_OFFER_NOTE}}': escapeHtml(locale.hero.offerNote),

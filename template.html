@@ -25,7 +25,7 @@
   <link rel="icon" href="/favicon.ico?v=4" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-round.png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="/style.css?v=5">
+  <link rel="stylesheet" href="/style.css?v=6">
   <script type="application/ld+json">
 {{FAQ_JSON_LD}}
   </script>
@@ -80,9 +80,6 @@
           <div class="hero-offer">
             <div class="hero-offer__text">
               <h2 class="hero-offer__title">{{HERO_OFFER_TITLE_HTML}}</h2>
-              <p class="hero-offer__desc">
-                {{HERO_OFFER_FREE_HTML}}
-              </p>
               <p class="hero-offer__desc">
                 {{HERO_OFFER_PAID_HTML}}
               </p>
@@ -179,6 +176,31 @@
   <script>
     const PAGE_LANG = {{PAGE_LANG_JSON}};
     const I18N = {{JS_STRINGS_JSON}};
+
+    const langToggle = document.querySelector('[data-js="lang-toggle"]');
+    const langMenu = document.querySelector('[data-js="lang-menu"]');
+    if (langToggle && langMenu) {
+      const closeLangMenu = ({ restoreFocus = false } = {}) => {
+        if (langMenu.hidden) return;
+        langMenu.hidden = true;
+        langToggle.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) langToggle.focus();
+      };
+      langToggle.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = langMenu.hidden;
+        langMenu.hidden = !willOpen;
+        langToggle.setAttribute('aria-expanded', String(willOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!langMenu.hidden && !langMenu.contains(e.target) && !langToggle.contains(e.target)) {
+          closeLangMenu();
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeLangMenu({ restoreFocus: true });
+      });
+    }
 
     const buyModal = document.querySelector('[data-js="buy-modal"]');
     const openBuyBtn = document.querySelector('[data-js="open-buy-modal"]');

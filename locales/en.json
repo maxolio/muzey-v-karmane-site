@@ -4,6 +4,7 @@
   "ogLocale": "en_US",
   "path": "/en/",
   "label": "EN",
+  "nativeName": "English",
   "switchAria": "Language switcher",
   "meta": {
     "title": "Pocket Museum — Explore World Masterpieces in High Resolution",
@@ -21,7 +22,6 @@
     "openHref": "https://app.muzey-v-karmane.ru/?lang=en",
     "extraLabel": "Optional upgrade:",
     "offerTitleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
-    "offerFreeHtml": "<strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.",
     "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399&nbsp;₽</strong>, no subscriptions (permanent access for the lifetime of the service):",
     "offerList": [
       "Up to 500 paintings and postcards in your personal collection",
