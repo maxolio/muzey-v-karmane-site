@@ -7,14 +7,14 @@
   "switchAria": "Language switcher",
   "meta": {
     "title": "Pocket Museum — Explore World Masterpieces in High Resolution",
-    "description": "Open collections of world museums with no ads or sign-up: zoom down to brushstrokes, AI art guide, 9:16 wallpapers, and blank postcards.",
+    "description": "Open collections of world museums with no sign-up: zoom down to brushstrokes, AI art guide, 9:16 wallpapers, and blank postcards.",
     "ogSiteName": "Pocket Museum",
     "ogTitle": "Digital Gallery of World Art",
-    "ogDescription": "Masterpieces from leading museums always with you — in high resolution, with an AI art guide and zero ads."
+    "ogDescription": "Masterpieces from leading museums always with you — in high resolution, with an AI art guide and translation."
   },
   "hero": {
     "titleHtml": "World Art <span class=\"text-accent\">in&nbsp;One App</span>",
-    "subtitleHtml": "<span class=\"hero__brand\">Pocket <span class=\"text-accent\">Museum</span></span> is a curated digital gallery powered by open museum archives.\n          Explore masterpieces in high resolution, read artwork stories with our AI guide, and build your personal collection.",
+    "subtitleHtml": "<span class=\"hero__brand\">Pocket <span class=\"text-accent\">Museum</span></span> is a personal world-art gallery that is always a pleasure to visit.\n          Discover remarkable artworks, explore the stories behind the paintings and their artists, inspect every brushstroke up close, save your favorites for later, and share your finds with friends.",
     "imgAlt": "Pocket Museum — vintage engraving of a winged messenger",
     "openLabel": "Open the gallery for free:",
     "openCta": "Open Web App",
@@ -22,13 +22,13 @@
     "extraLabel": "Optional upgrade:",
     "offerTitleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
     "offerFreeHtml": "<strong>Free &amp; no sign-up:</strong> open collections from world museums (CC0 archives), full-resolution zoom, AI art guide, and up to 5 local bookmarks on your device.",
-    "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):",
+    "offerPaidHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399 ₽</strong> (Russian bank cards / SBP, no subscriptions or recurring charges):",
     "offerList": [
       "expand your profile limit up to 500 saved artworks;",
       "sync your personal collection across all devices via email and a 6-digit access code."
     ],
     "offerNote": "Only your text bookmark list is stored on our server — all artwork images load directly from open museum archives.",
-    "buyCta": "Upgrade · 299 ₽"
+    "buyCta": "Upgrade · 399 ₽"
   },
   "sections": {
     "benefitsTitleHtml": "About <span class=\"text-accent\">the App</span>",
@@ -39,11 +39,11 @@
     {
       "num": "01",
       "titleHtml": "Leading World Museums for Free",
-      "text": "Thousands of high-resolution paintings from open museum archives (Open Access, CC0) — no sign-up, no ads, and no subscription."
+      "text": "Thousands of high-resolution paintings from open museum archives (Open Access, CC0) — no sign-up and no subscription."
     },
     {
       "num": "02",
-      "titleHtml": "Personal Catalog &amp; Cloud Sync\n              <span class=\"badge-pro\">★ Optional · 299 ₽</span>",
+      "titleHtml": "Personal Catalog &amp; Cloud Sync\n              <span class=\"badge-pro\">★ Optional · 399 ₽</span>",
       "text": "Local Favorites store up to 5 bookmarks on your device for free, while Personal Catalog expands the limit to 500 artworks and syncs across all your devices."
     },
     {
@@ -103,7 +103,7 @@
       "a": "Yes. In zoom mode you can inspect every brushstroke, download the full-resolution original, or save and share a cropped detail. In the Workshop section you’ll also find 9:16 phone wallpapers and blank postcards."
     },
     {
-      "q": "How does the optional Personal Catalog (299 ₽) work?",
+      "q": "How does the optional Personal Catalog (399 ₽) work?",
       "a": "It is an optional one-time upgrade (paid in RUB via Russian cards / SBP, with no subscriptions). After payment you receive a 6-digit access code by email that expands Favorites to 500 artworks and syncs them across your devices."
     },
     {
@@ -124,7 +124,7 @@
     "ariaLabel": "Personal Catalog",
     "titleHtml": "Personal <span class=\"text-accent\">Catalog</span>",
     "closeAria": "Close",
-    "leadHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>299 ₽</strong> (Russian cards / SBP, no subscriptions):",
+    "leadHtml": "<strong>Personal Catalog</strong> — one-time payment of <strong>399 ₽</strong> (Russian cards / SBP, no subscriptions):",
     "list": [
       "expand your profile limit up to 500 saved artworks;",
       "sync across all devices via email and a 6-digit access code."
@@ -133,7 +133,7 @@
     "emailPlaceholder": "Email address for your access code",
     "consentOfferHtml": "I accept the <a class=\"doc__link\" href=\"/en/offer.html\" target=\"_blank\" rel=\"noopener noreferrer\">Public Offer</a>",
     "consentPdHtml": "I agree to the <a class=\"doc__link\" href=\"/en/consent.html\" target=\"_blank\" rel=\"noopener noreferrer\">Personal Data Consent</a> and <a class=\"doc__link\" href=\"/en/privacy.html\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>",
-    "submitLabel": "Pay · 299 ₽",
+    "submitLabel": "Pay · 399 ₽",
     "enterCodeHref": "https://app.muzey-v-karmane.ru/?enter_code=1&lang=en",
     "enterCodeLabel": "Enter code",
     "haveCodeHtml": "Already have an access code? <a class=\"doc__link\" href=\"https://app.muzey-v-karmane.ru/?enter_code=1&lang=en\" target=\"_blank\" rel=\"noopener noreferrer\">Sign in to the web app</a>."
@@ -148,6 +148,6 @@
     "redirecting": "Redirecting to checkout…",
     "createUrlError": "Could not create a payment link.",
     "startPaymentError": "Could not start payment. Please try again later.",
-    "submitLabel": "Pay · 299 ₽"
+    "submitLabel": "Pay · 399 ₽"
   }
 }
